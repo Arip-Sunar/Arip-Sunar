@@ -15,7 +15,6 @@ A passionate developer, coder, and inventor.
 - 🤖 **AI & ML Learner:** Exploring intelligent systems, data-driven models, and the foundations of machine learning.
 - 📱 **App Developer:** Building practical, user-focused mobile applications with clean design and efficient logic.
 - 🎮 **Game Developer:** Creating interactive games that blend creativity, logic, and engaging gameplay.
-- 🦾 **Robotics Engineer:** Designing and experimenting with hardware, sensors, and automation systems.
 - 🔍 **Explorer & Learner:** Constantly discovering new technologies and sharpening skills through hands-on practice.
 - 💡 **Tech Inventor:** Turning innovative ideas into real-world solutions using code, circuits, and creativity.
 
