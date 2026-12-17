@@ -58,17 +58,24 @@ A passionate developer, coder, and inventor.
 </p>
 
 ## 📊 Contribution Graph
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Arip-Sunar&theme=tokyo-night&hide_border=true" />
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Arip-Sunar&theme=tokyo-night&hide_border=true"
+    alt="Arip's GitHub Contribution Graph"
+    width="100%"
+  />
 </p>
 
 
 ## 🏆 Most Used Languages
 
 <p align="center">
-  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Arip-Sunar&layout=compact&theme=tokyonight&hide_border=true" />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arip-Sunar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+    alt="Arip's Most Used Languages"
+  />
 </p>
-
 
 <h3 align="center">🙏 Thank You for Visiting My GitHub Profile! 🚀</h3>
 
