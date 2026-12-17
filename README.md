@@ -57,15 +57,27 @@ A passionate developer, coder, and inventor.
   <img src="https://streak-stats.demolab.com?user=Arip-Sunar&theme=tokyonight&hide_border=true" />
 </p>
 
-## 📊 Contribution Graph
+
+## 🐍 My GitHub Contributions
 
 <p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Arip-Sunar&theme=tokyo-night&hide_border=true"
-    alt="Arip's GitHub Contribution Graph"
-    width="100%"
-  />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Arip-Sunar/Arip-Sunar/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Arip-Sunar/Arip-Sunar/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="Arip's GitHub contribution snake"
+      src="https://raw.githubusercontent.com/Arip-Sunar/Arip-Sunar/output/github-contribution-grid-snake.svg"
+      width="100%"
+    />
+  </picture>
 </p>
+
 
 
 ## 🏆 Most Used Languages
