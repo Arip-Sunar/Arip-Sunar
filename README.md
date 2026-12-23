@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Arip Sunar!
 
-<h3 align="center">🦾 Inventor | Developer | Computer Engineering Student 🤖</h3>
+<h3 align="center">🦾 Inventor | Developer | Computer Engineer 🤖</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=AI+%26+Machine+Learning+Learner;Full-Stack+Developer+in+Progress;Mobile+App+Developer;Game+Development+Enthusiast;Turning+Ideas+Into+Reality+%F0%9F%9A%80" alt="Typing SVG" />
@@ -39,14 +39,14 @@ Hey there! I'm **Arip Sunar** — a curious mind passionate about technology, cr
 
 ---
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Arip-Sunar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arip-Sunar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
 </p>
 
-## 🔥 GitHub Streak
+## GitHub Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Arip-Sunar&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
@@ -66,7 +66,7 @@ Hey there! I'm **Arip Sunar** — a curious mind passionate about technology, cr
 
 ---
 
-## 🌐 Connect With Me
+## Connect With Me
 
 <p align="center">
   <a href="mailto:aripsunar451@gmail.com">
@@ -88,7 +88,7 @@ Hey there! I'm **Arip Sunar** — a curious mind passionate about technology, cr
 
 ---
 
-## 🎯 My Developer Journey
+##  My Developer Journey
 
 - 🌱 Learning something new every day.
 - 🧠 Exploring AI-powered applications.
