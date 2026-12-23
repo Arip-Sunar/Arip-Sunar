@@ -49,7 +49,7 @@ Hey there! I'm **Arip Sunar** — a curious mind passionate about technology, cr
 ## GitHub Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Arip-Sunar&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+ <img src="https://streak-stats.demolab.com?user=Arip-Sunar&theme=tokyonight&hide_border=true&v=2" alt="GitHub Streak" />
 </p>
 
 ---
