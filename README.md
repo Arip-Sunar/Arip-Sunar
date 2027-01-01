@@ -39,12 +39,6 @@ Hey there! I'm **Arip Sunar** — a curious mind passionate about technology, cr
 
 ---
 
-## GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Arip-Sunar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arip-Sunar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
-</p>
 
 ## GitHub Streak
 
